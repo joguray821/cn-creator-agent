@@ -1,0 +1,75 @@
+# 国内平台运营工具与 Skill 精选整合
+
+一份按平台和场景整理的清单，收录可用于 AI Agent 的开源 Skill 与工具，
+覆盖小红书、抖音、B站、公众号、知乎、X 等平台，并提供组合用法（recipes）。
+
+所有收录项目归原作者所有，本仓库只做索引、分类和整合说明，
+不复制、不打包分发他人的代码与内容。
+
+> 这不是涨粉工具，不保证流量和变现。发布类工具请遵守各平台规则，
+> 重要发布请人工确认，账号风险请自行评估。
+> Star 与更新时间为 2026-12-18 查询时的数据，License 以原仓库为准。
+
+## 怎么用
+
+- **人看**：按下面分类找工具，点原仓库链接看安装说明。
+- **Agent 用**：让 Agent 先读 `AGENTS.md` 和 `data/catalog.yaml`，
+  按任务从目录里选合适的 Skill/工具，再按 `recipes/` 组合使用。
+- **组合用法**：见 `recipes/`，目前有小红书图文、口播视频、一稿多发三条流水线。
+
+## 选题与研究
+
+| 项目 | Star | 说明 |
+|---|---:|---|
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 121,778 | 让 Agent 读取 X、Reddit、YouTube、GitHub、B站、小红书等平台内容 |
+| [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) | 9,689 | 社媒研究 Skill：爆款帖、评论挖掘、竞品拆解（依赖其服务） |
+| [Jesseovo/last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn) | 2,404 | 中文互联网近 30 天热点研究，附原始来源 |
+
+## 内容工作流
+
+| 项目 | Star | 说明 |
+|---|---:|---|
+| [ZJU-REAL/Easel](https://github.com/ZJU-REAL/Easel) | 5,454 | 趋势发现、内容创作、多平台发布的 Agent |
+| [yanhua1010/self-media-content-workflow](https://github.com/yanhua1010/self-media-content-workflow) | 784 | 模块化自媒体 Skill：选题、平台文案、短视频、发布、数据 |
+| [redfox-data/redfox-community](https://github.com/redfox-data/redfox-community) | 477 | 灵感、选题、文案、数据复盘 Skill 合集 |
+| [UnderleveledBuilder/awesome-social-media-skills](https://github.com/UnderleveledBuilder/awesome-social-media-skills) | 433 | 同类自媒体 Skill 精选清单，可交叉参考 |
+
+## 小红书与多平台发布
+
+| 项目 | Star | 说明 |
+|---|---:|---|
+| [yikart/AiToEarn](https://github.com/yikart/AiToEarn) | 30,053 | AI 内容与多平台发布工具（抖音/快手/视频号/小红书等），使用前请核查合规边界 |
+| [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | 17,780 | 小红书 MCP Server |
+
+## 视频剪辑
+
+| 项目 | Star | 说明 |
+|---|---:|---|
+| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 24,454 | 长视频自动切片，生成字幕、封面和发布文案，本地优先 |
+| [Melvynx/video-agent-skills](https://github.com/Melvynx/video-agent-skills) | 322 | 脚本、剪辑、发布短视频的 Skill |
+| [like-attract/video-to-note](https://github.com/like-attract/video-to-note) | 234 | B站/抖音/本地视频转结构化笔记，本地优先 |
+| [znyupup/ai-video-editing-skill](https://github.com/znyupup/ai-video-editing-skill) | 208 | ffmpeg + Whisper 自动剪辑 Skill |
+| [jinchenma94/jinchenma-ai-video-editing](https://github.com/jinchenma94/jinchenma-ai-video-editing) | 129 | 中文口播视频剪辑 Skill |
+
+## 通用 Skill 库（上游索引）
+
+| 项目 | Star | 说明 |
+|---|---:|---|
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 81,830 | Claude Skills 与工具精选清单 |
+
+## 收录标准
+
+- 与国内平台运营或内容创作直接相关，能被 Agent 调用或辅助 Agent 工作。
+- 仓库可公开访问，有基本说明；优先近期仍在更新的项目。
+- 不收录刷粉刷量、搬运洗稿、绕过验证码/风控的项目。
+- 自荐项目请在提交时标注；收录不代表背书。
+
+## 贡献
+
+欢迎提交新项目或纠错，格式见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+提交前请确认原仓库链接、License 和最近更新时间。
+
+## License
+
+本仓库的原创整理文字采用 MIT License。收录项目的代码与内容
+归各自原作者所有，适用其原仓库的 License。

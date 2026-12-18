@@ -1,0 +1,124 @@
+# 国内平台运营工具与 Skill 目录
+# star 与 updated_at 为 2026-12-18 查询数据；license 以原仓库为准，未核实的标注 unverified。
+checked_at: "2026-12-18"
+items:
+  - name: "Panniantong/Agent-Reach"
+    url: "https://github.com/Panniantong/Agent-Reach"
+    category: "选题与研究"
+    platforms: ["X", "Reddit", "YouTube", "GitHub", "Bilibili", "Xiaohongshu"]
+    stars: 121778
+    license: "unverified"
+    updated_at: "2026-12-18"
+    note: "让 Agent 读取多平台内容；注意各平台条款与访问频率"
+  - name: "ScrapeCreators/social-media-research-skills"
+    url: "https://github.com/ScrapeCreators/social-media-research-skills"
+    category: "选题与研究"
+    platforms: ["TikTok", "Instagram", "YouTube", "Reddit", "X", "LinkedIn"]
+    stars: 9689
+    license: "unverified"
+    updated_at: "2026-12-18"
+    note: "社媒研究 Skill，依赖其服务，核查费用"
+  - name: "Jesseovo/last30days-skill-cn"
+    url: "https://github.com/Jesseovo/last30days-skill-cn"
+    category: "选题与研究"
+    platforms: ["Xiaohongshu", "Bilibili", "Weibo", "Zhihu"]
+    stars: 2404
+    license: "unverified"
+    updated_at: "2026-12-18"
+    note: "中文互联网近 30 天热点研究，附原始来源"
+  - name: "ZJU-REAL/Easel"
+    url: "https://github.com/ZJU-REAL/Easel"
+    category: "内容工作流"
+    platforms: ["Xiaohongshu", "Douyin", "Zhihu", "Bilibili"]
+    stars: 5454
+    license: "unverified"
+    updated_at: "2026-12-18"
+    note: "趋势、创作、发布、复盘的 Agent；发布前人工确认"
+  - name: "yanhua1010/self-media-content-workflow"
+    url: "https://github.com/yanhua1010/self-media-content-workflow"
+    category: "内容工作流"
+    platforms: ["Xiaohongshu", "WeChat", "X", "YouTube"]
+    stars: 784
+    license: "unverified"
+    updated_at: "2026-12-17"
+    note: "模块化自媒体 Skill"
+  - name: "redfox-data/redfox-community"
+    url: "https://github.com/redfox-data/redfox-community"
+    category: "内容工作流"
+    platforms: ["Xiaohongshu", "Douyin"]
+    stars: 477
+    license: "unverified"
+    updated_at: "2026-12-14"
+    note: "选题、文案、数据复盘 Skill 合集"
+  - name: "UnderleveledBuilder/awesome-social-media-skills"
+    url: "https://github.com/UnderleveledBuilder/awesome-social-media-skills"
+    category: "内容工作流"
+    platforms: ["Xiaohongshu", "Douyin", "WeChat", "Bilibili", "X", "YouTube", "TikTok"]
+    stars: 433
+    license: "unverified"
+    updated_at: "2026-12-18"
+    note: "同类精选清单，可交叉参考"
+  - name: "yikart/AiToEarn"
+    url: "https://github.com/yikart/AiToEarn"
+    category: "小红书与多平台发布"
+    platforms: ["Douyin", "Kuaishou", "Shipinhao", "Xiaohongshu"]
+    stars: 30053
+    license: "unverified"
+    updated_at: "2026-12-18"
+    note: "多平台发布工具；使用前核查平台规则与账号风险"
+  - name: "xpzouying/xiaohongshu-mcp"
+    url: "https://github.com/xpzouying/xiaohongshu-mcp"
+    category: "小红书与多平台发布"
+    platforms: ["Xiaohongshu"]
+    stars: 17780
+    license: "unverified"
+    updated_at: "2026-12-18"
+    note: "小红书 MCP Server；发布前人工确认"
+  - name: "zhouxiaoka/autoclip"
+    url: "https://github.com/zhouxiaoka/autoclip"
+    category: "视频剪辑"
+    platforms: ["Douyin", "Xiaohongshu", "TikTok", "YouTube Shorts"]
+    stars: 24454
+    license: "unverified"
+    updated_at: "2026-12-18"
+    note: "长视频自动切片、字幕、封面，本地优先"
+  - name: "Melvynx/video-agent-skills"
+    url: "https://github.com/Melvynx/video-agent-skills"
+    category: "视频剪辑"
+    platforms: ["YouTube Shorts", "TikTok", "Instagram Reels"]
+    stars: 322
+    license: "unverified"
+    updated_at: "2026-12-17"
+    note: "短视频脚本、剪辑、发布 Skill"
+  - name: "like-attract/video-to-note"
+    url: "https://github.com/like-attract/video-to-note"
+    category: "视频剪辑"
+    platforms: ["Bilibili", "Douyin"]
+    stars: 234
+    license: "unverified"
+    updated_at: "2026-12-16"
+    note: "视频转结构化笔记，本地优先"
+  - name: "znyupup/ai-video-editing-skill"
+    url: "https://github.com/znyupup/ai-video-editing-skill"
+    category: "视频剪辑"
+    platforms: ["Douyin", "Bilibili", "YouTube"]
+    stars: 208
+    license: "unverified"
+    updated_at: "2026-12-17"
+    note: "ffmpeg + Whisper 自动剪辑"
+  - name: "jinchenma94/jinchenma-ai-video-editing"
+    url: "https://github.com/jinchenma94/jinchenma-ai-video-editing"
+    category: "视频剪辑"
+    platforms: ["Douyin", "Bilibili", "Xiaohongshu"]
+    stars: 129
+    license: "unverified"
+    updated_at: "2026-12-18"
+    note: "中文口播剪辑 Skill"
+  - name: "ComposioHQ/awesome-claude-skills"
+    url: "https://github.com/ComposioHQ/awesome-claude-skills"
+    category: "通用 Skill 库"
+    platforms: ["Claude Code", "Codex", "Cursor"]
+    stars: 81830
+    license: "unverified"
+    updated_at: "2026-12-18"
+    note: "上游索引，不重复收录其全部内容"
