@@ -1,5 +1,5 @@
 # 国内平台运营工具与 Skill 目录
-# star 与 updated_at 为 2026-12-18 查询数据；license 以原仓库为准，未核实的标注 unverified。
+# star、license、updated_at 为 2026-12-18 逐个核查原仓库的数据；license 未声明表示原仓库无 License 文件。
 checked_at: "2026-12-18"
 items:
   - name: "Panniantong/Agent-Reach"
@@ -7,118 +7,277 @@ items:
     category: "选题与研究"
     platforms: ["X", "Reddit", "YouTube", "GitHub", "Bilibili", "Xiaohongshu"]
     stars: 121778
-    license: "unverified"
+    license: "MIT"
     updated_at: "2026-12-18"
-    note: "让 Agent 读取多平台内容；注意各平台条款与访问频率"
+    description: "让 Agent 读取多平台内容"
+    note: "注意各平台条款与访问频率"
   - name: "ScrapeCreators/social-media-research-skills"
     url: "https://github.com/ScrapeCreators/social-media-research-skills"
     category: "选题与研究"
     platforms: ["TikTok", "Instagram", "YouTube", "Reddit", "X", "LinkedIn"]
     stars: 9689
-    license: "unverified"
+    license: "MIT"
     updated_at: "2026-12-18"
-    note: "社媒研究 Skill，依赖其服务，核查费用"
+    description: "社媒研究 Skill：爆款帖、评论挖掘、竞品拆解"
+    note: "依赖其服务，核查费用"
+  - name: "rachelos/we-mp-rss"
+    url: "https://github.com/rachelos/we-mp-rss"
+    category: "选题与研究"
+    platforms: ["WeChat"]
+    stars: 5413
+    license: "MIT"
+    updated_at: "2026-12-18"
+    description: "公众号转 Markdown/RSS，定时订阅"
+    note: "订阅抓取请遵守平台规则"
   - name: "Jesseovo/last30days-skill-cn"
     url: "https://github.com/Jesseovo/last30days-skill-cn"
     category: "选题与研究"
     platforms: ["Xiaohongshu", "Bilibili", "Weibo", "Zhihu"]
     stars: 2404
-    license: "unverified"
+    license: "MIT"
     updated_at: "2026-12-18"
-    note: "中文互联网近 30 天热点研究，附原始来源"
+    description: "中文互联网近 30 天热点研究，附原始来源"
+    note: ""
+  - name: "joeseesun/qiaomu-opencli-skills"
+    url: "https://github.com/joeseesun/qiaomu-opencli-skills"
+    category: "选题与研究"
+    platforms: ["Bilibili", "Zhihu", "X", "YouTube", "Weibo", "Xiaohongshu"]
+    stars: 999
+    license: "MIT"
+    updated_at: "2026-12-18"
+    description: "用 opencli 与多平台网站交互"
+    note: "使用登录态时注意账号安全"
+  - name: "nashsu/autocli-skill"
+    url: "https://github.com/nashsu/autocli-skill"
+    category: "选题与研究"
+    platforms: ["Bilibili", "Zhihu", "X", "YouTube", "Weibo", "Reddit"]
+    stars: 940
+    license: "未声明"
+    updated_at: "2026-12-17"
+    description: "跨 55+ 平台获取实时信息"
+    note: "复用浏览器登录态，注意账号安全"
+  - name: "runningZ1/union-search-skill"
+    url: "https://github.com/runningZ1/union-search-skill"
+    category: "选题与研究"
+    platforms: ["Web", "GitHub", "YouTube", "Zhihu"]
+    stars: 786
+    license: "MIT"
+    updated_at: "2026-12-17"
+    description: "一次搜索 51 个渠道并去重"
+    note: ""
+  - name: "atian-create/lingzao-skill"
+    url: "https://github.com/atian-create/lingzao-skill"
+    category: "选题与研究"
+    platforms: ["Xiaohongshu", "Douyin", "WeChat"]
+    stars: 315
+    license: "MIT-0"
+    updated_at: "2026-12-18"
+    description: "小红书、抖音、公众号创作者公开内容研究"
+    note: ""
   - name: "ZJU-REAL/Easel"
     url: "https://github.com/ZJU-REAL/Easel"
     category: "内容工作流"
     platforms: ["Xiaohongshu", "Douyin", "Zhihu", "Bilibili"]
     stars: 5454
-    license: "unverified"
+    license: "Apache-2.0"
     updated_at: "2026-12-18"
-    note: "趋势、创作、发布、复盘的 Agent；发布前人工确认"
+    description: "趋势发现、内容创作、多平台发布的 Agent"
+    note: "发布前人工确认"
   - name: "yanhua1010/self-media-content-workflow"
     url: "https://github.com/yanhua1010/self-media-content-workflow"
     category: "内容工作流"
     platforms: ["Xiaohongshu", "WeChat", "X", "YouTube"]
     stars: 784
-    license: "unverified"
+    license: "MIT"
     updated_at: "2026-12-17"
-    note: "模块化自媒体 Skill"
+    description: "模块化自媒体 Skill：选题、文案、短视频、发布、数据"
+    note: ""
   - name: "redfox-data/redfox-community"
     url: "https://github.com/redfox-data/redfox-community"
     category: "内容工作流"
     platforms: ["Xiaohongshu", "Douyin"]
     stars: 477
-    license: "unverified"
+    license: "未声明"
     updated_at: "2026-12-14"
-    note: "选题、文案、数据复盘 Skill 合集"
+    description: "灵感、选题、文案、数据复盘 Skill 合集"
+    note: "无 License 文件，使用前联系作者确认"
   - name: "UnderleveledBuilder/awesome-social-media-skills"
     url: "https://github.com/UnderleveledBuilder/awesome-social-media-skills"
     category: "内容工作流"
     platforms: ["Xiaohongshu", "Douyin", "WeChat", "Bilibili", "X", "YouTube", "TikTok"]
     stars: 433
-    license: "unverified"
+    license: "CC0-1.0"
     updated_at: "2026-12-18"
-    note: "同类精选清单，可交叉参考"
-  - name: "yikart/AiToEarn"
-    url: "https://github.com/yikart/AiToEarn"
-    category: "小红书与多平台发布"
-    platforms: ["Douyin", "Kuaishou", "Shipinhao", "Xiaohongshu"]
-    stars: 30053
-    license: "unverified"
-    updated_at: "2026-12-18"
-    note: "多平台发布工具；使用前核查平台规则与账号风险"
+    description: "同类自媒体 Skill 精选清单，可交叉参考"
+    note: ""
+  - name: "wenziai/wenzi-xiaohongshu-workflow"
+    url: "https://github.com/wenziai/wenzi-xiaohongshu-workflow"
+    category: "内容工作流"
+    platforms: ["Xiaohongshu"]
+    stars: 224
+    license: "未声明"
+    updated_at: "2026-12-14"
+    description: "小红书定位、选题、改稿、图文规划、排期复盘"
+    note: "无 License 文件，使用前联系作者确认"
   - name: "xpzouying/xiaohongshu-mcp"
     url: "https://github.com/xpzouying/xiaohongshu-mcp"
-    category: "小红书与多平台发布"
+    category: "小红书与图文"
     platforms: ["Xiaohongshu"]
     stars: 17780
-    license: "unverified"
+    license: "Apache-2.0"
     updated_at: "2026-12-18"
-    note: "小红书 MCP Server；发布前人工确认"
+    description: "小红书 MCP Server"
+    note: "发布前人工确认"
+  - name: "op7418/guizang-social-card-skill"
+    url: "https://github.com/op7418/guizang-social-card-skill"
+    category: "小红书与图文"
+    platforms: ["Xiaohongshu", "WeChat"]
+    stars: 8551
+    license: "AGPL-3.0"
+    updated_at: "2026-12-18"
+    description: "小红书图文卡片与公众号封面对生成"
+    note: "AGPL 协议，商用/分发注意义务"
+  - name: "isjiamu/gzh-design-skill"
+    url: "https://github.com/isjiamu/gzh-design-skill"
+    category: "公众号"
+    platforms: ["WeChat"]
+    stars: 4637
+    license: "AGPL-3.0"
+    updated_at: "2026-12-18"
+    description: "Markdown 排成公众号编辑器可粘贴的 HTML"
+    note: "AGPL 协议，商用/分发注意义务"
+  - name: "geekjourneyx/md2wechat-skill"
+    url: "https://github.com/geekjourneyx/md2wechat-skill"
+    category: "公众号"
+    platforms: ["WeChat", "Zhihu"]
+    stars: 3848
+    license: "Source Available (BSL 1.1)"
+    updated_at: "2026-12-18"
+    description: "公众号创作与发布 CLI：排版、配图、草稿"
+    note: "非 OSI 开源协议，商用前看清条款"
+  - name: "Jane-xiaoer/xiaoer-wx-svg"
+    url: "https://github.com/Jane-xiaoer/xiaoer-wx-svg"
+    category: "公众号"
+    platforms: ["WeChat"]
+    stars: 267
+    license: "MIT"
+    updated_at: "2026-12-16"
+    description: "公众号 SVG 动效长图，推草稿箱"
+    note: ""
+  - name: "alchaincyf/huashu-douyin-kit"
+    url: "https://github.com/alchaincyf/huashu-douyin-kit"
+    category: "抖音与B站"
+    platforms: ["Douyin"]
+    stars: 169
+    license: "MIT"
+    updated_at: "2026-12-18"
+    description: "抖音对标账号、热点、拆解、复盘 Skill"
+    note: "发布功能使用前人工确认"
+  - name: "lucky-Luor/bilibili-douyin-notes"
+    url: "https://github.com/lucky-Luor/bilibili-douyin-notes"
+    category: "抖音与B站"
+    platforms: ["Bilibili", "Douyin", "YouTube", "Xiaohongshu"]
+    stars: 231
+    license: "MIT"
+    updated_at: "2026-12-18"
+    description: "视频整理成 Markdown 笔记，本地语音识别"
+    note: ""
+  - name: "JimmyLv/bibigpt-skill"
+    url: "https://github.com/JimmyLv/bibigpt-skill"
+    category: "抖音与B站"
+    platforms: ["YouTube", "Bilibili"]
+    stars: 157
+    license: "MIT"
+    updated_at: "2026-12-16"
+    description: "视频总结 MCP + Skill，带时间戳"
+    note: "核查是否依赖付费服务"
+  - name: "WJZ-P/douyin-upload-mcp-skill"
+    url: "https://github.com/WJZ-P/douyin-upload-mcp-skill"
+    category: "抖音与B站"
+    platforms: ["Douyin"]
+    stars: 92
+    license: "AGPL-3.0"
+    updated_at: "2026-12-09"
+    description: "抖音视频/图文上传 MCP & Skill"
+    note: "浏览器自动化上传，账号风险自评"
+  - name: "yikart/AiToEarn"
+    url: "https://github.com/yikart/AiToEarn"
+    category: "多平台发布"
+    platforms: ["Douyin", "Kuaishou", "Shipinhao", "Xiaohongshu"]
+    stars: 30053
+    license: "MIT"
+    updated_at: "2026-12-18"
+    description: "AI 内容与多平台发布工具"
+    note: "使用前核查平台规则与账号风险"
+  - name: "whut09/MultiPublish"
+    url: "https://github.com/whut09/MultiPublish"
+    category: "多平台发布"
+    platforms: ["Douyin", "Kuaishou", "Xiaohongshu", "Shipinhao", "Bilibili"]
+    stars: 52
+    license: "MIT"
+    updated_at: "2026-12-17"
+    description: "短视频多平台一键发布"
+    note: "Windows 工具；自动化发布风险自评"
   - name: "zhouxiaoka/autoclip"
     url: "https://github.com/zhouxiaoka/autoclip"
     category: "视频剪辑"
     platforms: ["Douyin", "Xiaohongshu", "TikTok", "YouTube Shorts"]
     stars: 24454
-    license: "unverified"
+    license: "MIT"
     updated_at: "2026-12-18"
-    note: "长视频自动切片、字幕、封面，本地优先"
+    description: "长视频自动切片、字幕、封面，本地优先"
+    note: ""
   - name: "Melvynx/video-agent-skills"
     url: "https://github.com/Melvynx/video-agent-skills"
     category: "视频剪辑"
     platforms: ["YouTube Shorts", "TikTok", "Instagram Reels"]
     stars: 322
-    license: "unverified"
+    license: "MIT"
     updated_at: "2026-12-17"
-    note: "短视频脚本、剪辑、发布 Skill"
+    description: "短视频脚本、剪辑、发布 Skill"
+    note: ""
   - name: "like-attract/video-to-note"
     url: "https://github.com/like-attract/video-to-note"
     category: "视频剪辑"
     platforms: ["Bilibili", "Douyin"]
     stars: 234
-    license: "unverified"
+    license: "MIT"
     updated_at: "2026-12-16"
-    note: "视频转结构化笔记，本地优先"
+    description: "视频转结构化笔记，本地优先"
+    note: ""
   - name: "znyupup/ai-video-editing-skill"
     url: "https://github.com/znyupup/ai-video-editing-skill"
     category: "视频剪辑"
     platforms: ["Douyin", "Bilibili", "YouTube"]
     stars: 208
-    license: "unverified"
+    license: "MIT"
     updated_at: "2026-12-17"
-    note: "ffmpeg + Whisper 自动剪辑"
+    description: "ffmpeg + Whisper 自动剪辑"
+    note: ""
   - name: "jinchenma94/jinchenma-ai-video-editing"
     url: "https://github.com/jinchenma94/jinchenma-ai-video-editing"
     category: "视频剪辑"
     platforms: ["Douyin", "Bilibili", "Xiaohongshu"]
     stars: 129
-    license: "unverified"
+    license: "MIT"
     updated_at: "2026-12-18"
-    note: "中文口播剪辑 Skill"
+    description: "中文口播剪辑 Skill"
+    note: ""
+  - name: "liuxingqitd/content-risk-detector"
+    url: "https://github.com/liuxingqitd/content-risk-detector"
+    category: "合规检查"
+    platforms: ["Douyin", "Xiaohongshu", "Shipinhao"]
+    stars: 58
+    license: "MIT"
+    updated_at: "2026-11-10"
+    description: "短视频逐字稿合规检测"
+    note: "检测结果仅供参考，不替代人工审查"
   - name: "ComposioHQ/awesome-claude-skills"
     url: "https://github.com/ComposioHQ/awesome-claude-skills"
     category: "通用 Skill 库"
     platforms: ["Claude Code", "Codex", "Cursor"]
     stars: 81830
-    license: "unverified"
+    license: "未声明"
     updated_at: "2026-12-18"
+    description: "Claude Skills 与工具精选清单"
     note: "上游索引，不重复收录其全部内容"
