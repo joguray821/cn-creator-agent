@@ -1,4 +1,19 @@
-# 国内平台运营工具与 Skill 精选整合
+<div align="center">
+
+# 📱 国内平台运营工具与 Skill 精选整合
+
+**小红书 · 抖音 · B站 · 公众号 · 知乎 · X —— 把仓库给你的 Agent，它就知道该用哪个工具。**
+
+[![Entries](https://img.shields.io/badge/entries-31-blue)](data/catalog.yaml)
+[![Platforms](https://img.shields.io/badge/platforms-6%2B-green)](#怎么用)
+[![Agent-ready](https://img.shields.io/badge/agent-ready-purple)](AGENTS.md)
+
+</div>
+
+> **怎么用（30 秒）**：人看按分类找工具；Agent 先读 `AGENTS.md` + `data/catalog.yaml`，
+> 按任务选 Skill/工具，再按 `recipes/` 组合：[小红书图文](recipes/xiaohongshu-image-post.md) ·
+> [口播视频](recipes/talking-head-video.md) · [一稿多发](recipes/one-draft-multi-platform.md)。
+> 每条都核查了 Star、License、更新时间，并标注风险（自动发布、账号安全、商用限制）。
 
 一份按平台和场景整理的清单，收录可用于 AI Agent 的开源 Skill 与工具，
 覆盖小红书、抖音、B站、公众号、知乎、X 等平台，并提供组合用法（recipes）。
