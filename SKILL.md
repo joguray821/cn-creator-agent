@@ -21,6 +21,8 @@ description: 国内平台运营 Skill 与工具精选目录（小红书、抖音
    - 小红书图文：`recipes/xiaohongshu-image-post.md`
    - 口播视频：`recipes/talking-head-video.md`
    - 一稿多发：`recipes/one-draft-multi-platform.md`
+   - 公众号长文：`recipes/wechat-long-form.md`
+   - 抖音对标拆解：`recipes/douyin-benchmark.md`
 5. **如实说明**：目录里没有合适工具时直说，不要编造项目、Star 数或功能。
 
 ## 边界（必须遵守）

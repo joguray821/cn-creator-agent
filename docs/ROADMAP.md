@@ -4,7 +4,7 @@
 核心判断：README 是转化率最高的页面——前三屏决定 star 和使用。
 SEO 是被动流量入口——GitHub 站内搜索 + Google 都要吃。
 
-## 已在本地完成、待发布（2026-12-18）
+## 已发布（2026-12-18 完成，2026-12-19 新手版上线）
 
 - README 新手化重构：横幅、一句话复制安装、「我想做 X 该装哪个」场景表、
   为什么用这个仓库、新手 FAQ、路线图入口；目录保留在下半部分。
@@ -15,11 +15,12 @@ SEO 是被动流量入口——GitHub 站内搜索 + Google 都要吃。
 
 ## P0：新手即插即用（下一步）
 
-1. **三条 recipes 新手化（本地已完成，待发布）**：每条已改成「复制这句给
+1. **recipes 新手化（已发布）**：每条已改成「复制这句给
    Agent → 它会做哪几步 → 你需要确认什么 → 预期产出结构示例」的格式。
 2. **安装方式矩阵**：README 增加 Muse / Cursor / Codex / Muse
    各自的安装一句话（核实各工具当前 Skill 安装方式后再写，不编造）。
-3. **场景扩充**：新增公众号长文、抖音对标拆解两条 recipes，覆盖最高频需求。
+3. **场景扩充（本地已完成，待发布）**：新增公众号长文、抖音对标拆解两条
+   recipes，README 场景表与 SKILL.md 已同步链接。
 4. **目录字段补齐**：catalog.yaml 每条补 `install`（一句话安装）、
    `difficulty`（新手友好度）、`cost`（免费/付费依赖）字段，
    Agent 推荐时可直接引用；README 表格同步加「难度」列。
@@ -29,7 +30,7 @@ SEO 是被动流量入口——GitHub 站内搜索 + Google 都要吃。
 1. **关键词布局**：README 标题/H2 覆盖长尾词——「小红书 Skill」、
    「抖音运营 AI 工具」、「公众号排版 Skill」、「自媒体 Agent」、
    「一稿多发」；FAQ 段落承接问答型搜索（已加，持续扩充）。
-2. **英文摘要段（本地已完成，待发布）**：README 末尾已加 English summary，
+2. **英文摘要段（已发布）**：README 末尾已加 English summary，
    覆盖英文搜索（Chinese social media skills / Xiaohongshu / Douyin / WeChat）。
 3. **About/topics 维护**：条目数变化时同步 About 描述数字；
    topics 保持 14–20 个，优先平台词 + agent-skills 类词。

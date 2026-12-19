@@ -45,7 +45,8 @@
 | 📕 做小红书图文 | [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) + [recipes/小红书图文](recipes/xiaohongshu-image-post.md) | 图文卡片生成，AGPL 协议注意商用 |
 | 🎙️ 做口播短视频 | [recipes/口播视频](recipes/talking-head-video.md) | 脚本 → 剪辑 → 字幕的现成流水线 |
 | 🔁 一篇稿子多平台发 | [recipes/一稿多发](recipes/one-draft-multi-platform.md) | 小红书/抖音/公众号版本改写 |
-| 📰 写公众号并排版 | [gzh-design-skill](https://github.com/isjiamu/gzh-design-skill) / [md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) | Markdown 一键排版、推草稿箱 |
+| 📰 写公众号长文并排版 | [recipes/公众号长文](recipes/wechat-long-form.md) | 大纲 → 正文 → 排版工具选型（含 License 提醒） |
+| 🎯 拆解抖音对标账号 | [recipes/抖音对标拆解](recipes/douyin-benchmark.md) | 只拆结构和方法，不搬运文案，转成自己的选题 |
 | 🔍 找选题、看热点 | [last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn) / [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 近 30 天热点、多平台内容读取 |
 | ✂️ 长视频切片 | [autoclip](https://github.com/zhouxiaoka/autoclip) | 自动切片+字幕+封面，本地优先 |
 | 📤 多平台发布 | [AiToEarn](https://github.com/yikart/AiToEarn) | 发布前务必人工确认，评估账号风险 |
@@ -57,7 +58,7 @@
 
 - **省时间**：31 个项目逐个核查过 License 和更新状态，标注了商用限制和账号风险，不用你一个个踩坑
 - **为 Agent 设计**：`SKILL.md` + `data/catalog.yaml` 结构化目录，Agent 能直接读、直接选、直接带你装
-- **有现成流水线**：`recipes/` 三条组合用法（小红书图文 / 口播视频 / 一稿多发），不是只有链接清单
+- **有现成流水线**：`recipes/` 五条组合用法（小红书图文 / 口播视频 / 一稿多发 / 公众号长文 / 抖音对标拆解），不是只有链接清单
 - **克制可信**：不收录刷粉刷量、搬运洗稿、绕风控的工具；不承诺涨粉和变现
 - **归原作者**：本仓库只做索引和整合说明，所有项目链接回原仓库，署名完整
 
