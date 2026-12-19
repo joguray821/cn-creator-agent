@@ -1,38 +1,72 @@
 <div align="center">
 
-# 📱 国内平台运营工具与 Skill 精选整合
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1033,50:3b2d63,100:4a9eff&height=150&section=header&text=cn-creator-agent&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=%E5%9B%BD%E5%86%85%E5%B9%B3%E5%8F%B0%E8%BF%90%E8%90%A5%20Skill%20%E7%B2%BE%E9%80%89%E6%95%B4%E5%90%88%20%C2%B7%20%E6%96%B0%E6%89%8B%E5%8D%B3%E6%8F%92%E5%8D%B3%E7%94%A8&descSize=15&descAlignY=56" width="100%" alt="cn-creator-agent"/>
 
-**小红书 · 抖音 · B站 · 公众号 · 知乎 · X —— 把仓库给你的 Agent，它就知道该用哪个工具。**
+**不会代码？没关系。把这个仓库发给你的 AI Agent，它就知道小红书、抖音、B站、公众号该用哪个 Skill。**
 
 [![Entries](https://img.shields.io/badge/entries-31-blue)](data/catalog.yaml)
-[![Platforms](https://img.shields.io/badge/platforms-6%2B-green)](#怎么用)
-[![Agent-ready](https://img.shields.io/badge/agent-ready-purple)](AGENTS.md)
+[![Platforms](https://img.shields.io/badge/platforms-6%2B-green)](#-我想做-x该装哪个)
+[![Agent-ready](https://img.shields.io/badge/agent-ready-purple)](SKILL.md)
+[![License checked](https://img.shields.io/badge/license-%E9%80%90%E4%B8%AA%E6%A0%B8%E6%9F%A5-orange)](#-收录标准)
+
+[🚀 30 秒上手](#-30-秒上手复制一句话) · [🎯 我想做 X，该装哪个](#-我想做-x该装哪个) · [📋 全部目录](#选题与研究) · [❓ 新手 FAQ](#-新手-faq)
 
 </div>
 
-> **怎么用（30 秒）**：人看按分类找工具；Agent 先读 `AGENTS.md` + `data/catalog.yaml`，
-> 按任务选 Skill/工具，再按 `recipes/` 组合：[小红书图文](recipes/xiaohongshu-image-post.md) ·
-> [口播视频](recipes/talking-head-video.md) · [一稿多发](recipes/one-draft-multi-platform.md)。
-> 每条都核查了 Star、License、更新时间，并标注风险（自动发布、账号安全、商用限制）。
+## 🚀 30 秒上手（复制一句话）
 
-一份按平台和场景整理的清单，收录可用于 AI Agent 的开源 Skill 与工具，
-覆盖小红书、抖音、B站、公众号、知乎、X 等平台，并提供组合用法（recipes）。
+你不需要懂代码，也不需要自己装一堆工具。打开你用的 AI Agent（Muse、Cursor、Codex、Muse 等支持 Skill 的工具），把下面这句发给它：
 
-所有收录项目归原作者所有，本仓库只做索引、分类和整合说明，
-不复制、不打包分发他人的代码与内容。
+```text
+请把 https://github.com/joguray821/cn-creator-agent 作为 Skill 安装/读取：
+先读仓库根目录的 SKILL.md 和 data/catalog.yaml，
+然后根据我的需求，从目录里帮我选合适的国内平台运营 Skill/工具，
+说明为什么选它、怎么装、有什么风险。不要编造目录里没有的项目。
+```
 
-> 这不是涨粉工具，不保证流量和变现。发布类工具请遵守各平台规则，
-> 重要发布请人工确认，账号风险请自行评估。
-> Star、License、更新时间为 2026-12-18 逐个核查原仓库的数据，
-> License 标注“未声明”的表示原仓库没有 License 文件，使用前请联系作者确认。
+然后直接说你的需求就行，比如：
 
-## 怎么用
+```text
+我想做小红书图文，帮我选一个合适的 Skill 并带我装好。
+```
 
-- **人看**：按下面分类找工具，点原仓库链接看安装说明。
-- **Agent 用**：让 Agent 先读 `AGENTS.md` 和 `data/catalog.yaml`，
-  按任务从目录里选合适的 Skill/工具，再按 `recipes/` 组合使用。
-- **组合用法**：见 `recipes/`，目前有小红书图文、口播视频、一稿多发三条流水线。
+```text
+帮我把这篇稿子改成小红书、抖音口播、公众号三个版本。
+```
 
+> 💡 **原理**：这个仓库本身就是一个 Skill（根目录有 `SKILL.md`）。Agent 读完就知道
+> 31 个精选工具各自适合什么场景、License 是什么、有什么账号风险，
+> 再按 `recipes/` 的现成流水线帮你组合使用。你只负责提需求和确认发布。
+
+## 🎯 我想做 X，该装哪个？
+
+| 我想… | 先看这个 | 说明 |
+|---|---|---|
+| 📕 做小红书图文 | [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) + [recipes/小红书图文](recipes/xiaohongshu-image-post.md) | 图文卡片生成，AGPL 协议注意商用 |
+| 🎙️ 做口播短视频 | [recipes/口播视频](recipes/talking-head-video.md) | 脚本 → 剪辑 → 字幕的现成流水线 |
+| 🔁 一篇稿子多平台发 | [recipes/一稿多发](recipes/one-draft-multi-platform.md) | 小红书/抖音/公众号版本改写 |
+| 📰 写公众号并排版 | [gzh-design-skill](https://github.com/isjiamu/gzh-design-skill) / [md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) | Markdown 一键排版、推草稿箱 |
+| 🔍 找选题、看热点 | [last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn) / [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 近 30 天热点、多平台内容读取 |
+| ✂️ 长视频切片 | [autoclip](https://github.com/zhouxiaoka/autoclip) | 自动切片+字幕+封面，本地优先 |
+| 📤 多平台发布 | [AiToEarn](https://github.com/yikart/AiToEarn) | 发布前务必人工确认，评估账号风险 |
+| 🛡️ 查内容合规 | [content-risk-detector](https://github.com/liuxingqitd/content-risk-detector) | 逐字稿风险检测，仅供参考 |
+
+完整目录在下面，按平台和场景分类，每条都核查了 Star、License、更新时间并标注风险。
+
+## ✨ 为什么用这个仓库，而不是自己搜？
+
+- **省时间**：31 个项目逐个核查过 License 和更新状态，标注了商用限制和账号风险，不用你一个个踩坑
+- **为 Agent 设计**：`SKILL.md` + `data/catalog.yaml` 结构化目录，Agent 能直接读、直接选、直接带你装
+- **有现成流水线**：`recipes/` 三条组合用法（小红书图文 / 口播视频 / 一稿多发），不是只有链接清单
+- **克制可信**：不收录刷粉刷量、搬运洗稿、绕风控的工具；不承诺涨粉和变现
+- **归原作者**：本仓库只做索引和整合说明，所有项目链接回原仓库，署名完整
+
+> ⚠️ 这不是涨粉工具，不保证流量和变现。自动发布类工具请遵守各平台规则，
+> 重要发布请人工确认，账号风险请自行评估。Star、License、更新时间为
+> 2026-12-18 逐个核查原仓库的数据；License 标注“未声明”的表示原仓库没有
+> License 文件，使用前请联系作者确认。
+
+## 📋 全部目录（31 个精选 Skill / 工具）
 
 ## 选题与研究
 
@@ -110,6 +144,41 @@
 |---|---:|---|---|
 | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 81,830 | 未声明 | Claude Skills 与工具精选清单（上游索引，不重复收录其全部内容） |
 
+
+## ❓ 新手 FAQ
+
+**Q：我完全不会代码，能用吗？**
+A：能。这个仓库就是给新手设计的：复制上面那一句话发给你的 Agent，
+它会读目录、帮你选工具、带你安装。你只需要说需求、确认结果。
+
+**Q：什么是 Skill？**
+A：Skill 是给 AI Agent 的“技能包”——一份说明文件，告诉 Agent 在某个场景下
+该怎么做、用什么工具。装上之后，Agent 就多了一项本事。本仓库根目录的
+`SKILL.md` 就是一个 Skill：装上它，Agent 就知道国内平台运营该选哪个工具。
+
+**Q：支持哪些 Agent？**
+A：支持 Skill / 读取仓库文件的 Agent 都可以，例如 Muse、Cursor、
+Codex、Muse 等。具体安装方式以你所用工具的文档为准，
+把仓库链接发给它并让它先读 `SKILL.md` 是最通用的办法。
+
+**Q：这些工具免费吗？能商用吗？**
+A：每个项目 License 不同，目录里逐条标注了。MIT/Apache-2.0 一般可商用；
+AGPL 商用和分发有义务；标注“未声明”的请先联系原作者。
+部分工具依赖付费服务，目录里也有提示，安装前让 Agent 先帮你确认。
+
+**Q：会自动帮我发帖吗？账号会不会被封？**
+A：默认只生成草稿，发布前必须你人工确认。自动发布类工具存在账号风险，
+目录里逐条标注了；请遵守各平台规则，不要刷量、不要批量营销号。
+
+**Q：目录里没有我要的工具怎么办？**
+A：欢迎提 Issue 或 PR 自荐，格式见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+收录标准见下；收录不代表背书。
+
+## 🗺️ 路线图
+
+优化迭代计划见 [docs/ROADMAP.md](docs/ROADMAP.md)：新手体验、目录扩充、
+SEO 与可发现性、数据自动核查的排期都在里面。
+
 ## 收录标准
 
 - 与国内平台运营或内容创作直接相关，能被 Agent 调用或辅助 Agent 工作。
@@ -126,3 +195,18 @@
 
 本仓库的原创整理文字采用 MIT License。收录项目的代码与内容
 归各自原作者所有，适用其原仓库的 License。
+
+## English summary
+
+**cn-creator-agent** is a curated, agent-ready directory of open-source
+Skills and tools for Chinese social-media creators: Xiaohongshu (RED),
+Douyin, Bilibili, WeChat Official Accounts, Zhihu, and X. It covers topic
+research, Xiaohongshu image posts, talking-head video editing, WeChat
+article formatting, multi-platform publishing, video clipping, and content
+compliance checks. Every entry was checked for stars, license, and recent
+updates on 2026-12-18, with account-risk and commercial-use notes where
+relevant. Beginners can hand this repository to an AI agent: the root
+`SKILL.md` tells the agent how to pick a suitable Skill from
+`data/catalog.yaml`, explain installation and risks, and follow the
+step-by-step recipes in `recipes/`. No fake engagement, no follower-growth
+promises; publishing defaults to drafts with human confirmation.
